@@ -10,7 +10,11 @@ Just another simple floating/taskbar monitor, that's all of it.
 
 For your AI usage in WinUI3 style, with Mica and Arcylic material.
 
-Providers: Claude Code and Codex (ChatGPT) quotas, GitHub Copilot and Grok (xAI) quotas, plus experimental DeepSeek and Kimi (API balance, and the Kimi Code plan quota after a browser sign-in). Each one is a toggle in Settings → Providers; Grok and Copilot reuse the sign-in you already have, or sign in from Settings.
+**Providers**
+
+<table align="center"><tr><td align="center" width="110"><img src="docs/logos/claude.svg" width="36" height="36" alt="Claude Code"><br><sub>Claude Code</sub></td><td align="center" width="110"><img src="docs/logos/openai.svg" width="36" height="36" alt="Codex (ChatGPT)"><br><sub>Codex (ChatGPT)</sub></td><td align="center" width="110"><img src="docs/logos/copilot.svg" width="36" height="36" alt="GitHub Copilot"><br><sub>GitHub Copilot</sub></td><td align="center" width="110"><img src="docs/logos/grok.svg" width="36" height="36" alt="Grok (xAI)"><br><sub>Grok (xAI)</sub></td></tr><tr><td align="center" width="110"><img src="docs/logos/gemini.svg" width="36" height="36" alt="Gemini"><br><sub>Gemini</sub></td><td align="center" width="110"><img src="docs/logos/antigravity.svg" width="36" height="36" alt="Antigravity"><br><sub>Antigravity</sub></td><td align="center" width="110"><img src="docs/logos/deepseek.svg" width="36" height="36" alt="DeepSeek *"><br><sub>DeepSeek *</sub></td><td align="center" width="110"><img src="docs/logos/kimi.svg" width="36" height="36" alt="Kimi *"><br><sub>Kimi *</sub></td></tr></table>
+
+<sub>* experimental: API balance, plus the Kimi Code plan quota after a browser sign-in.</sub> Each one is a toggle in Settings → Providers; Grok, Copilot, Gemini and Antigravity reuse the sign-in you already have, or sign in from Settings.
 
 一个简单的 WinUI3 风格的 AI 用量显示悬浮窗，可选云母、亚克力材质，支持 Claude、ChatGPT（Codex）、GitHub Copilot、Grok，以及实验性的 DeepSeek 和 Kimi。
 
