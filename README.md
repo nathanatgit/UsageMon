@@ -53,4 +53,4 @@ The `.msixbundle` is self-signed: import `UsageMon-signing-certificate.cer` into
 
 ## License
 
-[MIT](LICENSE). Third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE). Third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
